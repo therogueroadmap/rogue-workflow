@@ -6,6 +6,8 @@ In GitHub Copilot CLI, apply the [Copilot dispatch instructions](../../../docs/c
 Part of rogue-workflow:subagent-driven-development. Run it once, before
 dispatching Task 1.
 
+In Codex, apply the [Codex dispatch instructions](../../../docs/codex.md).
+
 Before dispatching Task 1, scan the plan once for conflicts, writing down
 what you checked as you check it:
 

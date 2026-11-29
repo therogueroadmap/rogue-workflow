@@ -21,6 +21,21 @@ From the [The Rogue Roadmap catalog](https://github.com/therogueroadmap/marketpl
 /plugin install rogue-workflow@therogueroadmap
 ```
 
+### Codex CLI
+
+From the root of this checkout, register the local marketplace and install the plugin:
+
+```sh
+codex plugin marketplace add .
+codex plugin add rogue-workflow@rogue-workflow-local
+```
+
+Open a new Codex session in the project you want to work on. Ask it to
+“Use the rogue-workflow brainstorming skill to design this change” or, for
+an existing plan, “Use rogue-workflow subagent-driven-development and
+delegate the plan tasks and reviews to subagents.” The execution phase
+requires a session with subagent tools, Bash and Git.
+
 ## Using it next to superpowers
 
 You do not need superpowers installed. If you have both, three skills overlap: `brainstorming`, `writing-plans` and `subagent-driven-development`. Each plugin registers its own, prefixed with its plugin name, so they never collide. What I saw when testing both together: if you name the skill, the one you named runs. If you do not, `superpowers:brainstorming` won in my test. Superpowers injects its own skill index at session start, which names only its own skills, and `brainstorming` has the same description in both plugins.
