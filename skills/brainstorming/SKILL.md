@@ -23,6 +23,8 @@ hundred decisions they never mention the way they would have made them.
 
 In GitHub Copilot CLI, apply the [Copilot dispatch instructions](../../docs/copilot.md).
 
+In Antigravity, apply the [Antigravity dispatch instructions](../../docs/antigravity.md).
+
 ## First: What Do You Actually Know?
 
 Before you reply, ask yourself: what do I know about what they want, and

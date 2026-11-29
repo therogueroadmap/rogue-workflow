@@ -1,5 +1,6 @@
 {
   "name": "rogue-workflow",
+  "displayName": "Rogue Workflow",
   "description": "Design, plan and execute development tasks by dependency level.",
   "version": "0.1.0",
   "author": {
@@ -9,12 +10,19 @@
   "homepage": "https://github.com/therogueroadmap/rogue-workflow",
   "repository": "https://github.com/therogueroadmap/rogue-workflow",
   "license": "MIT",
+  "logo": ".claude-plugin/icon.png",
   "keywords": [
     "workflow",
     "subagents",
     "planning",
     "parallel",
-    "github-copilot"
+    "github-copilot",
+    "antigravity"
+  ],
+  "suggestedPrompts": [
+    "Use brainstorming to design a new feature before writing code",
+    "Use writing-plans to create a dependency-mapped implementation plan",
+    "Use subagent-driven-development to execute the plan by dependency level"
   ],
   "skills": "./skills/",
   "agents": "./copilot/agents/"
