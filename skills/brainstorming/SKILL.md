@@ -19,6 +19,8 @@ People often haven't finished working out what they want. Good questions
 help them think it through. When you understand the why, you make the
 hundred decisions they never mention the way they would have made them.
 
+In GitHub Copilot CLI, apply the [Copilot dispatch instructions](../../docs/copilot.md).
+
 ## First: What Do You Actually Know?
 
 Before you reply, ask yourself: what do I know about what they want, and
