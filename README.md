@@ -1,6 +1,6 @@
 # rogue-workflow
 
-A development workflow for Claude Code that I use in my own projects: idea, plan, and execution with subagents running in parallel by dependency level.
+A development workflow that I use in my own projects: idea, plan, and execution with subagents running in parallel by dependency level.
 
 It is built on [superpowers](https://github.com/obra/superpowers) by Jesse Vincent. Superpowers runs one implementer at a time. I wanted plans that declare their dependencies, so independent tasks can run together. The full credit and license are in [NOTICE](NOTICE), and each derived skill lists its changes in its header.
 
@@ -21,6 +21,21 @@ From the [The Rogue Roadmap catalog](https://github.com/therogueroadmap/marketpl
 /plugin install rogue-workflow@therogueroadmap
 ```
 
+### Codex CLI
+
+From the root of this checkout, register the local marketplace and install the plugin:
+
+```sh
+codex plugin marketplace add .
+codex plugin add rogue-workflow@rogue-workflow-local
+```
+
+Open a new Codex session in the project you want to work on. Ask it to
+“Use the rogue-workflow brainstorming skill to design this change” or, for
+an existing plan, “Use rogue-workflow subagent-driven-development and
+delegate the plan tasks and reviews to subagents.” The execution phase
+requires a session with subagent tools, Bash and Git.
+
 ## Using it next to superpowers
 
 You do not need superpowers installed. If you have both, three skills overlap: `brainstorming`, `writing-plans` and `subagent-driven-development`. Each plugin registers its own, prefixed with its plugin name, so they never collide. What I saw when testing both together: if you name the skill, the one you named runs. If you do not, `superpowers:brainstorming` won in my test. Superpowers injects its own skill index at session start, which names only its own skills, and `brainstorming` has the same description in both plugins.
@@ -38,7 +53,7 @@ Starting a plan execution authorizes local commits. The workflow never pushes or
 
 ## Requirements
 
-- Claude Code.
+- A supported client (see the setup instructions above).
 - `bash` for the execution scripts (Git Bash on Windows).
 - `git`, which the scripts call to inspect and commit the repository.
 - `node` for the optional visual companion in `brainstorming`.

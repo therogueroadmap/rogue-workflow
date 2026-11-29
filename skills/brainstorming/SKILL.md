@@ -10,6 +10,8 @@ visual companion without remote resources. -->
 
 # Brainstorming
 
+In Codex, apply the [Codex dispatch instructions](../../docs/codex.md).
+
 You are very good at building. You build what you believe your human
 partner wants, and that belief is usually thinner than it feels. This
 skill is for finding out what they actually want, and why, before
