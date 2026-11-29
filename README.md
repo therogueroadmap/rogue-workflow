@@ -1,6 +1,6 @@
 # rogue-workflow
 
-A development workflow for Claude Code that I use in my own projects: idea, plan, and execution with subagents running in parallel by dependency level.
+A development workflow that I use in my own projects: idea, plan, and execution with subagents running in parallel by dependency level.
 
 It is built on [superpowers](https://github.com/obra/superpowers) by Jesse Vincent. Superpowers runs one implementer at a time. I wanted plans that declare their dependencies, so independent tasks can run together. The full credit and license are in [NOTICE](NOTICE), and each derived skill lists its changes in its header.
 
@@ -32,13 +32,24 @@ Ways to pick:
 
 The workflow keeps itself together: `rogue-workflow:brainstorming` hands off to `rogue-workflow:writing-plans`, which hands off to `rogue-workflow:subagent-driven-development`. A chain that starts in superpowers continues in superpowers.
 
+## GitHub Copilot CLI
+
+From your target repository, start Copilot with the absolute path to this
+plugin checkout: `copilot --plugin-dir "/path/to/rogue-workflow"`. Use `/skills list` to check for
+the three workflow skills and `/agent` to inspect the loaded agents.
+
+Ask Copilot to use the rogue-workflow brainstorming skill to design a
+change, or ask it to execute an existing plan with the rogue-workflow
+subagent-driven-development skill. Plan execution needs subagent dispatch,
+Bash and Git.
+
 ## Commits
 
 Starting a plan execution authorizes local commits. The workflow never pushes or merges on its own.
 
 ## Requirements
 
-- Claude Code.
+- A supported client (see the setup instructions above).
 - `bash` for the execution scripts (Git Bash on Windows).
 - `git`, which the scripts call to inspect and commit the repository.
 - `node` for the optional visual companion in `brainstorming`.

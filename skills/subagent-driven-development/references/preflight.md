@@ -1,6 +1,8 @@
 <!-- Based on superpowers 7.0.2 by Jesse Vincent (MIT, see NOTICE). Changes: skill name only. -->
 # The Pre-flight Scan
 
+In GitHub Copilot CLI, apply the [Copilot dispatch instructions](../../../docs/copilot.md).
+
 Part of rogue-workflow:subagent-driven-development. Run it once, before
 dispatching Task 1.
 

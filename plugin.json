@@ -1,0 +1,21 @@
+{
+  "name": "rogue-workflow",
+  "description": "Design, plan and execute development tasks by dependency level.",
+  "version": "0.1.0",
+  "author": {
+    "name": "José R. Pérez Sandó",
+    "email": "contact@therogueroadmap.com"
+  },
+  "homepage": "https://github.com/therogueroadmap/rogue-workflow",
+  "repository": "https://github.com/therogueroadmap/rogue-workflow",
+  "license": "MIT",
+  "keywords": [
+    "workflow",
+    "subagents",
+    "planning",
+    "parallel",
+    "github-copilot"
+  ],
+  "skills": "./skills/",
+  "agents": "./copilot/agents/"
+}

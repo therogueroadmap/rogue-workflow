@@ -2,3 +2,4 @@
 *.sh text eol=lf
 *.cjs text eol=lf
 skills/subagent-driven-development/scripts/* text eol=lf
+skills/*/SKILL.md text eol=lf
