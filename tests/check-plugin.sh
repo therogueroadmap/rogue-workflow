@@ -63,6 +63,14 @@ check_sdd() {
   for x in implementer-prompt.md task-reviewer-prompt.md re-review-prompt.md final-reviewer-prompt.md; do hasnt "$d/$x" "general-purpose"; done
   for x in task-brief sdd-workspace review-package sdd-repo; do hasnt "$d/scripts/$x" ".superpowers"; done
 }
+check_orchestration() {
+  d=skills/orchestrator-session
+  need $d/SKILL.md; need $d/template.md; need $d/driver.md
+  need skills/context-phase-cuts/SKILL.md; need skills/handoff/SKILL.md
+  has $d/SKILL.md "name: orchestrator-session"; has skills/context-phase-cuts/SKILL.md "name: context-phase-cuts"; has skills/handoff/SKILL.md "name: handoff"
+  has NOTICE "Matt Pocock"
+  hasnt $d/SKILL.md "ESTADO-"; hasnt $d/SKILL.md "Bloqueo:"
+}
 check_budget() {
   for f in "$root"/skills/*/SKILL.md; do
     [ -f "$f" ] || continue
@@ -122,8 +130,9 @@ case "$comp" in
   writing-plans) check_writing_plans ;;
   sdd) check_sdd ;;
   agents) check_agents ;;
+  orchestration) check_orchestration ;;
   private) check_private ;;
-  all) check_manifest; check_brainstorming; check_writing_plans; check_sdd; check_agents; check_private; check_budget ;;
+  all) check_manifest; check_brainstorming; check_writing_plans; check_sdd; check_agents; check_orchestration; check_private; check_budget ;;
   *) echo "unknown component: $comp"; exit 2 ;;
 esac
 [ "$fail" -eq 0 ] && echo "OK: $comp"

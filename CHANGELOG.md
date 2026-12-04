@@ -4,6 +4,9 @@
 
 ### Added
 - Plugin icon (`.claude-plugin/icon.png`).
+- `orchestrator-session` skill (Claude Code only): runs a session that coordinates subagents across steps or levels, interactive or autonomous.
+- `context-phase-cuts` skill (Claude Code only): recommends context cuts between phases and the model that fits the work.
+- `handoff` skill (Claude Code only), derived from mattpocock/skills (MIT): writes a handoff document inside the project.
 
 ### Security
 - Brainstorm companion: the bootstrap page embeds the server token instead of the key read from the request, and escapes `<` in it.
