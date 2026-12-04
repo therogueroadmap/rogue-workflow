@@ -3,6 +3,8 @@
 
 In GitHub Copilot CLI, apply the [Copilot dispatch instructions](../../../docs/copilot.md).
 
+In Antigravity, apply the [Antigravity dispatch instructions](../../../docs/antigravity.md).
+
 Part of rogue-workflow:subagent-driven-development. Run it once, before
 dispatching Task 1.
 

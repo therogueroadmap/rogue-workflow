@@ -58,6 +58,12 @@ change, or ask it to execute an existing plan with the rogue-workflow
 subagent-driven-development skill. Plan execution needs subagent dispatch,
 Bash and Git.
 
+## Antigravity
+
+To install the plugin globally from this checkout, copy or link the repository into `~/.gemini/config/plugins/rogue-workflow` (or add its parent directory with `"include_only": ["rogue-workflow"]` in `~/.gemini/config/plugins.json`). For skills-only discovery inside a single project, point `.agents/skills.json` at the checkout's `skills` directory.
+
+Once loaded, ask Antigravity to use `brainstorming`, `writing-plans`, or `subagent-driven-development` (the plugin reads [the Antigravity dispatch guide](docs/antigravity.md) to register and dispatch the role subagents). Plan execution requires subagent dispatch, `bash` (Git Bash on Windows), and `git`.
+
 ## Commits
 
 Starting a plan execution authorizes local commits. The workflow never pushes or merges on its own.

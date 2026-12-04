@@ -17,6 +17,8 @@ Write implementation plans for an engineer who has not seen this codebase or thi
 
 In GitHub Copilot CLI, apply the [Copilot dispatch instructions](../../docs/copilot.md).
 
+In Antigravity, apply the [Antigravity dispatch instructions](../../docs/antigravity.md).
+
 **Announce at start:** "I'm using the writing-plans skill to create the implementation plan."
 
 **Save plans to:** `docs/superpowers/plans/YYYY-MM-DD-<feature-name>.md`
