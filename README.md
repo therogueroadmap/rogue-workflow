@@ -11,6 +11,9 @@ It is built on [superpowers](https://github.com/obra/superpowers) by Jesse Vince
 | `brainstorming` | Checks for prior specs and plans. Leaves the commit to you. Asks for technical content in software specs |
 | `writing-plans` | Dependency map with levels, and a verifier that checks every assumed symbol against the code |
 | `subagent-driven-development` | Parallel execution by level, one commit per task made by the controller, and a checkpoint on disk |
+| `orchestrator-session` | Claude Code only. Runs a session that coordinates subagents across several steps or levels, interactive or autonomous with `/goal` |
+| `context-phase-cuts` | Claude Code only. Recommends where to cut context between phases (`/compact`, `/clear`, `/handoff`) and which model fits the work |
+| `handoff` | Claude Code only. Derived from [mattpocock/skills](https://github.com/mattpocock/skills). Writes a handoff document inside the project for a fresh session |
 
 ## Install
 
@@ -74,7 +77,18 @@ Starting a plan execution authorizes local commits. The workflow never pushes or
 - `bash` for the execution scripts (Git Bash on Windows).
 - `git`, which the scripts call to inspect and commit the repository.
 - `node` for the optional visual companion in `brainstorming`.
+- Claude Code for `orchestrator-session`, `context-phase-cuts` and `handoff`; they use `/goal`, `AskUserQuestion`, `/clear`, `/handoff` and `Monitor`.
+
+## Recommended setup
+
+For `orchestrator-session` with plans of three or more levels, install `multisession-dev-plugin`, which provides the long-plan driver:
+
+```text
+/plugin install multisession-dev-plugin@therogueroadmap
+```
+
+Its driver scripts are PowerShell 7. Without it, the orchestrator runs one subagent per level.
 
 ## Status
 
-Version 0.1.0. In progress: I am still testing it against real plans.
+Version 0.2.0. In progress: I am still testing it against real plans.
