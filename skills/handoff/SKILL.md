@@ -32,7 +32,13 @@ Include a "suggested skills" section in the document, naming which skills the ne
 
 ## Prompt mode
 
-Print one fenced code block the user can paste into a fresh session. Do not create any file and do not commit.
+Do not create any file and do not commit. The prompt must stand out from the rest of the output, so present it exactly like this:
+
+1. One label line in bold, in the conversation's language, for example `**Prompt para la nueva sesión:**`.
+2. The prompt as a block quote with every line in italic code: each line is `> *` + backtick + the line + backtick + `*`, and each blank line between paragraphs is a lone `>`. Example of one line, written here with a placeholder: `> *`<line of the prompt>`*`.
+3. Nothing after the last quoted line. Do not add "ready to copy" or any other closing line: it blends into the prompt.
+
+Write the prompt as plain text: no Markdown headings, bold or horizontal rules, and no backticks of its own (write paths, branches and commands bare), because a backtick would close the inline code on that line. Keep each line a single physical line.
 
 The prompt is an instruction addressed to the fresh agent, 5 to 15 lines, in the language the conversation used, with:
 - **Goal:** what is being done and why.
@@ -40,4 +46,4 @@ The prompt is an instruction addressed to the fresh agent, 5 to 15 lines, in the
 - **Next step:** the first concrete action to take.
 - **References:** paths or URLs of the artifacts to read (spec, plan, handoff, branch, key files).
 
-Name a skill only if the next agent must call it to do the work. Do not add anything outside the block except one line saying it is ready to copy.
+Name a skill only if the next agent must call it to do the work.
