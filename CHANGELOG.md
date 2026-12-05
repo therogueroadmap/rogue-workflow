@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-04
+
 ### Added
 - Plugin icon (`.claude-plugin/icon.png`).
 - `orchestrator-session` skill (Claude Code only): runs a session that coordinates subagents across steps or levels, interactive or autonomous.
