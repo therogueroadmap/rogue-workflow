@@ -12,7 +12,7 @@ hasnt() { [ -f "$root/$1" ] || { err "missing $1"; return; }; if grep -qF -- "$2
 check_manifest() {
   need .claude-plugin/plugin.json; need LICENSE; need NOTICE; need README.md; need CHANGELOG.md
   need .github/workflows/publishable.yml; need docs/driver-contract.md
-  python -c "import json,sys; d=json.load(open(sys.argv[1],encoding='utf-8')); assert d['name']=='rogue-workflow'; assert d['version']=='0.2.0'; assert 'dependencies' not in d" "$root/.claude-plugin/plugin.json" || err "bad plugin.json"
+  python -c "import json,sys; d=json.load(open(sys.argv[1],encoding='utf-8')); assert d['name']=='rogue-workflow'; assert d['version']=='0.3.0'; assert 'dependencies' not in d" "$root/.claude-plugin/plugin.json" || err "bad plugin.json"
   has NOTICE "Jesse Vincent"; has NOTICE "Permission is hereby granted"; has README.md "obra/superpowers"; has README.md "## Requirements"
 }
 check_brainstorming() {

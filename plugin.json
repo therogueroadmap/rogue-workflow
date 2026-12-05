@@ -2,7 +2,7 @@
   "name": "rogue-workflow",
   "displayName": "Rogue Workflow",
   "description": "Design, plan and execute development tasks by dependency level.",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "author": {
     "name": "José R. Pérez Sandó",
     "email": "contact@therogueroadmap.com"
