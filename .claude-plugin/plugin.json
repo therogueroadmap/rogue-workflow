@@ -1,7 +1,7 @@
 {
   "name": "rogue-workflow",
   "description": "A level-based development workflow for Claude Code, built on superpowers: from idea to plan to parallel execution by dependency level.",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "author": {
     "name": "José R. Pérez Sandó",
     "email": "contact@therogueroadmap.com"
