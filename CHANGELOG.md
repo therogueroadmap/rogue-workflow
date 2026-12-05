@@ -2,6 +2,11 @@
 
 ## [Unreleased]
 
+## [0.3.1] - 2026-12-05
+
+### Changed
+- `handoff` prompt mode: the prompt is now shown under a bold label as a block quote in italic inline code, with nothing after it, so it stands out from the rest of the output.
+
 ## [0.3.0] - 2026-12-05
 
 ### Added
