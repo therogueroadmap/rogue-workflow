@@ -13,7 +13,7 @@ It is built on [superpowers](https://github.com/obra/superpowers) by Jesse Vince
 | `subagent-driven-development` | Parallel execution by level, one commit per task made by the controller, and a checkpoint on disk |
 | `orchestrator-session` | Claude Code only. Runs a session that coordinates subagents across several steps or levels, interactive or autonomous with `/goal` |
 | `context-phase-cuts` | Claude Code only. Recommends where to cut context between phases (`/compact`, `/clear`, `/handoff`) and which model fits the work |
-| `handoff` | Claude Code only. Derived from [mattpocock/skills](https://github.com/mattpocock/skills). Writes a handoff document inside the project for a fresh session |
+| `handoff` | Claude Code only. Derived from [mattpocock/skills](https://github.com/mattpocock/skills). Writes a handoff document inside the project for a fresh session, or with `--prompt` prints a short continuation prompt in the chat |
 
 ## Install
 

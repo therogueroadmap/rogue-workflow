@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+### Added
+- `handoff`: prompt mode (`--prompt` or `--corto`, or an argument that asks only for a prompt). It prints a short continuation prompt in the chat instead of writing a document. Without the flag it keeps writing the document.
+
 ## [0.2.0] - 2026-12-04
 
 ### Added
