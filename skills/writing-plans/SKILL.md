@@ -126,6 +126,14 @@ owns the code, in that task's own step style.]
 ---
 ```
 
+**Dependency Map column order is a contract.** `Level` is always the last
+column. Executors read the level from the last cell of each row, and the
+multi-session driver rejects a map whose `Level` column is anywhere else.
+Extra columns (a part, an owner, a repo) go between `Depends On` and
+`Level`. This holds even when the request lists the columns in another
+order: keep the requested columns, move `Level` to the end, and say so in
+your report.
+
 ## Task Structure
 
 ````markdown
@@ -210,7 +218,7 @@ After writing the complete plan, look at the spec with fresh eyes and check the 
 
 **5. Proportion:** Compare the plan's length to the spec's. A plan several times longer than the spec it implements is a transcript of the program, not a plan. If code blocks are most of the document, replace bodies with signatures, test names and assertions, and check that each step is still unambiguous.
 
-**6. Dependency correctness:** Is every dependency accurate? Could a missing one break a parallel task? Does a false one serialize tasks needlessly?
+**6. Dependency correctness:** Is every dependency accurate? Could a missing one break a parallel task? Does a false one serialize tasks needlessly? Is `Level` the last column of the Dependency Map?
 
 If you find issues, fix them inline. No need to re-review — just fix and move on. If you find a spec requirement with no task, add the task.
 

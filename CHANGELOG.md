@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+### Fixed
+- `writing-plans`: the Dependency Map's `Level` column is always the last one, even when the request lists the columns in another order. The multi-session driver reads the level from the last column and rejected a plan written with `Level` third of four.
+
 ## [0.3.1] - 2026-12-05
 
 ### Changed
