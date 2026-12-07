@@ -91,4 +91,4 @@ Its driver scripts are PowerShell 7. Without it, the orchestrator runs one subag
 
 ## Status
 
-Version 0.3.1. In progress: I am still testing it against real plans.
+Version 0.3.2. In progress: I am still testing it against real plans.
