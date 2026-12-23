@@ -10,7 +10,7 @@ On the hotfix branch with a clean tree:
 
 `driver-prepare.ps1 -SourcePlan "<source plan>" -Repo "<repo>" -Branch "<branch>" [-MaxCostUsd <n>] [-CheckOnly]`
 
-Prints `levels:`, `copied:` and `command:`. `ERROR <code>` (exit 1): nothing is copied. Fix the source, never the copy. Prepare after changing the source and before every launch.
+Prints `levels:`, `copied:` and `command:`. `ERROR <code>` (exit 1): nothing is copied. Fix the source, never the copy. Prepare after changing the source and before every launch. `-MaxCostUsd` is optional: without a figure from the user, omit it (no cap) and launch; it is not missing data.
 
 | Code | Remedy |
 |---|---|
