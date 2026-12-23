@@ -42,7 +42,7 @@ Types: `auto`, `gate:external`, `gate:product`, `gate:deliverable`, `wait:extern
 ## Decisions up front
 Data and decisions already known (branches, Jira keys, paths, budget):
 - <data or decision> — <date>
-- driver cost cap (no answer means no cap): <USD or no cap> — <date>
+- driver cost cap (optional): no cap by default. Ask once, unless `DECISIONS-<topic>.md` already records it; record there the figure, or "no cap" if the user gives none
 
 In autonomous mode, the session asks for whatever is missing in a single `AskUserQuestion` before the first `auto` step.
 

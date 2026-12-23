@@ -133,7 +133,7 @@ The dashboard opens in the browser, for monitoring.
    ```
    Deferred or rejected gate: `discarded by the user` in `Steps`. After stopping on `Blocked: user`, the user acts and pastes the line again.
 2. **First action.** No "table only" reply: read what the prompt lists, show the step table and start.
-3. **Decisions up front** (untested). Before the first `auto`, ask for whatever the map will need (branches, Jira keys, paths, budget and, with a driver, its cost cap; no answer means no cap) in a single `AskUserQuestion`; if nothing is missing, do not ask.
+3. **Decisions up front** (untested). Before the first `auto`, ask for whatever the map will need (branches, Jira keys, paths, budget and, with a driver, its cost cap) in a single `AskUserQuestion`; if nothing is missing, do not ask. The cost cap is optional: ask once, with "no cap" as an option, unless the user already decided it. Without a figure, record "no cap" and launch without `-MaxCostUsd`; never record it as pending, ask again or hold the launch for it.
 4. **Subagent per step.** Each non-trivial `auto` (writing, review, certification…) goes to a `claude` + `opus` subagent (mechanical: `rogue-workflow` table). To run a plan (only with one or two pending levels), one per level, which invokes `rogue-workflow:subagent-driven-development`. Contract:
    - Report of ≤ 15 lines: result, verification with exit code, commits, gates. If something is missing: SendMessage to the same subagent.
    - Facing a gate it does not act: it describes it with options and a recommendation.

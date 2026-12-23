@@ -2,6 +2,11 @@
 
 ## [Unreleased]
 
+## [0.3.3] - 2026-12-23
+
+### Fixed
+- `orchestrator-session`: the driver cost cap is explicitly optional. The session asks for it once; without a figure it records "no cap" and launches, instead of leaving the cap pending or holding the launch for it.
+
 ## [0.3.2] - 2026-12-06
 
 ### Fixed
