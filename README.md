@@ -4,6 +4,8 @@ A development workflow that I use in my own projects: idea, plan, and execution 
 
 It is built on [superpowers](https://github.com/obra/superpowers) by Jesse Vincent. Superpowers runs one implementer at a time. I wanted plans that declare their dependencies, so independent tasks can run together. The full credit and license are in [NOTICE](NOTICE), and each derived skill lists its changes in its header.
 
+[Watch the short video (in Spanish)](https://www.youtube.com/watch?v=OeApOZzII3E).
+
 ## Skills
 
 | Skill | What it adds to the superpowers original |
@@ -91,4 +93,4 @@ Its driver scripts are PowerShell 7. Without it, the orchestrator runs one subag
 
 ## Status
 
-Version 0.3.3. In progress: I am still testing it against real plans.
+Version 0.3.3. I use it in all my development work.
